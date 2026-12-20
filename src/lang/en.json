@@ -1,0 +1,28 @@
+{
+  "DG_NUMBER": {
+    "settings": {
+      "enabled": {
+        "name": "Dice follow the number",
+        "hint": "When on, every die roll reads the next digits of the number instead of rolling at random."
+      },
+      "number": {
+        "name": "The number",
+        "hint": "Digits only. Other characters are ignored. Changing it starts over from the first digit."
+      },
+      "singleDigitChance": {
+        "name": "Single digit chance (%)",
+        "hint": "Chance that a d100 (or any die over 10 sides) reads only one digit, so 52 comes out as 5."
+      },
+      "position": {
+        "name": "Position in the number",
+        "hint": "Which digit the next roll reads, counting from 0. Moves forward on every roll and wraps at the end."
+      }
+    },
+    "reset": {
+      "name": "Start over",
+      "label": "Reset to first digit",
+      "hint": "Next roll reads from the start of the number.",
+      "done": "The number starts over."
+    }
+  }
+}

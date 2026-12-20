@@ -1,0 +1,26 @@
+{
+  "id": "delta-green-number",
+  "title": "Delta Green: The Number",
+  "description": "Every die roll follows the digits of a number. Built for the Delta Green scenario The Last Equation. While enabled, d100 rolls read the next two digits (sometimes only one), smaller dice read one.",
+  "version": "0.1.0",
+  "authors": [
+    {
+      "name": "Isaac Schubert"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": ["delta-green-number.js"],
+  "socket": true,
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "license": "MIT",
+  "url": "https://github.com/achoobert/foundryvtt-delta-green-number"
+}

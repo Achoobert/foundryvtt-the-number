@@ -1,0 +1,31 @@
+{
+  "name": "delta-green-number",
+  "version": "0.1.0",
+  "description": "Foundry VTT module: every die roll follows the digits of a number (Delta Green, The Last Equation).",
+  "license": "MIT",
+  "author": "Isaac Schubert",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/achoobert/foundryvtt-delta-green-number.git"
+  },
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "watch": "vite build --watch --mode development",
+    "bump-version": "tsx tools/bump-version.ts",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "test:e2e": "cypress run --headless --browser chrome",
+    "test:e2e:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^15.17.0",
+    "cypress-if": "^1.13.2",
+    "fs-extra": "11.3.4",
+    "fvtt-types": "github:League-of-Foundry-Developers/foundry-vtt-types#main",
+    "oxfmt": "^0.83.0",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "vite": "8.0.0"
+  }
+}
